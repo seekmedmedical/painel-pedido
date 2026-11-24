@@ -1,5 +1,32 @@
 [
   {
+    "id": 1795524655928,
+    "num": "1485",
+    "po": "",
+    "cliente": "ASSOCIAÇÃO DE SAÚDE PORTUGUESA DE BENEFICÊNCIA / 11.939.445/0001-58",
+    "dataPed": "24/11/2026",
+    "dataEnt": "Saída prevista após 07/12/2026",
+    "status": 2,
+    "nfPre": "Ref. Proposta/Pedido SeekMed 1485\nFrete CIF – Aos cuidados de: Kaio Anisio\nPrevisão de saída: após a primeira semana de dezembro/2026, devido à chegada da perneira tamanho M – conforme solicitado e de acordo com o cliente.",
+    "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
+    "transNome": "FRETE CIF – A DEFINIR",
+    "transVol": "1",
+    "transPct": "0",
+    "pasta": "pedidos",
+    "path": "pedidos/1485/index.html",
+    "pagesUrl": "https://seekmedmedical.github.io/painel-pedido/pedidos/1485/",
+    "docFolder": "pedidos/1485",
+    "produtos": [
+      {
+        "name": "Sistema de Compressão Anti-trombose TVP/EP Phlebo Press DVT 760D - Mego Afek",
+        "desc": "Aguardando chegada da perneira tam. M – saída prevista após a 1ª semana de dezembro",
+        "qty": "1",
+        "pct": 50
+      }
+    ],
+    "publishedAt": "24/11/2026, 09:50:55"
+  },
+  {
     "id": 1792586290877,
     "num": "1466",
     "po": "OC 300069 – SPRINGBOK",
