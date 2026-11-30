@@ -1,0 +1,32 @@
+[
+  {
+    "protocolo": "SAC2611300890",
+    "cliente": "WALL STREET EMPRESARIAL",
+    "pedido": "1253",
+    "assunto": "Status da compra – solicitação de previsão de entrega",
+    "abertura": "30/11/2026",
+    "prazo": "04/12/2026",
+    "status": 2,
+    "historico": [
+      { "data": "17/11/2026", "texto": "Solicitação recebida pelo cliente (status da compra conforme NF)." },
+      { "data": "18/11/2026", "texto": "Solicitação encaminhada ao setor de SAC." },
+      { "data": "30/11/2026", "texto": "Protocolo de atendimento aberto. Caso em análise prioritária pelo SAC." }
+    ],
+    "atualizadoEm": "30/11/2026 08:00"
+  },
+  {
+    "protocolo": "SAC2611301061",
+    "cliente": "BIOSPINE BRASIL",
+    "pedido": "2856",
+    "assunto": "Pedido não recebido – solicitação de previsão de entrega",
+    "abertura": "30/11/2026",
+    "prazo": "04/12/2026",
+    "status": 2,
+    "historico": [
+      { "data": "25/11/2026", "texto": "Solicitação recebida pelo site (pedido ainda não entregue)." },
+      { "data": "25/11/2026", "texto": "Solicitação encaminhada ao setor de SAC." },
+      { "data": "30/11/2026", "texto": "Protocolo de atendimento aberto. Caso em análise prioritária pelo SAC." }
+    ],
+    "atualizadoEm": "30/11/2026 08:00"
+  }
+]
