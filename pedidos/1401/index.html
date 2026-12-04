@@ -90,7 +90,7 @@ header{background:#fff;border-bottom:1px solid var(--border);padding:0 40px;heig
     <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
     <span class="logo-text">Seek<span>med</span></span>
   </div>
-  <span id="hBadge" class="badge-status em-preparacao"><span class="dot"></span><span id="hTxt">Recebido em Estoque</span></span>
+  <span id="hBadge" class="badge-status em-preparacao"><span class="dot"></span><span id="hTxt">Em Serviço</span></span>
 </header>
 <div class="container">
   <div class="order-meta">
@@ -143,8 +143,8 @@ header{background:#fff;border-bottom:1px solid var(--border);padding:0 40px;heig
             <div class="transport-avatar">TM</div>
             <div><div class="transport-name">TRANSPORTADORA MARION (entrada)</div><div class="transport-vol">1 volume &nbsp;·&nbsp; <span class="tag blue">Recebido na SeekMed</span></div><div class="transport-vol" style="margin-top:4px">Devolução: coleta FOB pela Navship</div></div>
           </div>
-          <div class="transport-pct-header"><span>Progresso do serviço</span><span>20%</span></div>
-          <div class="transport-bar"><div class="transport-bar-fill" style="width:20%"></div></div>
+          <div class="transport-pct-header"><span>Progresso do serviço</span><span>40%</span></div>
+          <div class="transport-bar"><div class="transport-bar-fill" style="width:40%"></div></div>
           <div class="transport-stages"><span>Recebido</span><span>Em serviço</span><span>Realizado</span><span>Coleta</span></div>
         </div>
       </div>
@@ -177,7 +177,7 @@ header{background:#fff;border-bottom:1px solid var(--border);padding:0 40px;heig
 // ── STEPS ────────────────────────────────────────────────────────────────
 // done=concluído(✓ sólido) · active=etapa atual(✓ sólido + glow) · sem classe=futuro
 const STATUS_MAP={1:{l:"Recebido em Estoque",c:"em-preparacao"},2:{l:"Em Serviço",c:"em-preparacao"},3:{l:"Serviço Realizado",c:"pronto"},4:{l:"Disponível para Coleta",c:"enviado"},5:{l:"Coletado",c:"pronto"}};
-const sv=1;
+const sv=2;
 for(let i=1;i<=5;i++){
   const e=document.getElementById("s"+i);
   e.className="step"+(i<sv?" done":i===sv?" active":"");
@@ -188,7 +188,7 @@ for(let i=1;i<=5;i++){
 const hb=document.getElementById("hBadge");hb.className="badge-status "+STATUS_MAP[sv].c;hb.innerHTML='<span class="dot"></span><span>'+STATUS_MAP[sv].l+'</span>';
 
 // ── PRODUTOS ─────────────────────────────────────────────────────────────
-const pr=[{"name": "DEA Zoll AED Plus · SN X24J857787", "desc": "Recebido em estoque – aguardando conferência e início do serviço de troca de idioma", "qty": "1", "pct": 20}, {"name": "DEA Zoll AED Plus · SN X24J857792", "desc": "Recebido em estoque – aguardando conferência e início do serviço de troca de idioma", "qty": "1", "pct": 20}, {"name": "DEA Zoll AED Plus · SN X24J857798", "desc": "Recebido em estoque – aguardando conferência e início do serviço de troca de idioma", "qty": "1", "pct": 20}];const pl=document.getElementById("productList");
+const pr=[{"name": "DEA Zoll AED Plus · SN X24J857787", "desc": "Em serviço – troca de idioma (português → inglês) em andamento", "qty": "1", "pct": 40}, {"name": "DEA Zoll AED Plus · SN X24J857792", "desc": "Em serviço – troca de idioma (português → inglês) em andamento", "qty": "1", "pct": 40}, {"name": "DEA Zoll AED Plus · SN X24J857798", "desc": "Em serviço – troca de idioma (português → inglês) em andamento", "qty": "1", "pct": 40}];const pl=document.getElementById("productList");
 pr.forEach((p,i)=>{const pct=Math.min(100,Math.max(0,p.pct));const bc=pct>=80?"full":pct>=40?"":pct>=20?"mid":"low";pl.innerHTML+='<div><div class="product-item"><span class="product-num">'+String(i+1).padStart(2,"0")+'.</span><div class="product-info"><div class="product-name">'+p.name+'</div><div class="product-desc">'+p.desc+'</div><div class="bar-wrap"><div class="bar-fill '+bc+'" style="width:'+pct+'%"></div></div></div><span class="product-qty">'+p.qty+'</span></div>'+(i<pr.length-1?'<div class="product-divider" style="margin:12px 0"></div>':'')+'</div>';});
 
 // ── TRANSPORTE — tag já injetada no HTML pelo backoffice ─────────────────
