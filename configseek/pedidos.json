@@ -1,5 +1,32 @@
 [
   {
+    "id": 1796395666431,
+    "num": "1491",
+    "po": "",
+    "cliente": "STETIKOS HOSPITAL LTDA / 17.515.925/0001-78",
+    "dataPed": "04/12/2026",
+    "dataEnt": "",
+    "status": 2,
+    "nfPre": "Ref. Proposta/Pedido SeekMed 1491\nPagamento à vista antecipado confirmado.\nFrete CIF – Aos cuidados de: João Hudson - Administrativo e Compras",
+    "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
+    "transNome": "FRETE CIF – A DEFINIR",
+    "transVol": "1",
+    "transPct": "0",
+    "pasta": "pedidos",
+    "path": "pedidos/1491/index.html",
+    "pagesUrl": "https://seekmedmedical.github.io/painel-pedido/pedidos/1491/",
+    "docFolder": "pedidos/1491",
+    "produtos": [
+      {
+        "name": "Perneira Reutilizável Phlebo Press DVT – Par – Tam. M",
+        "desc": "Pagamento confirmado – pedido em processamento",
+        "qty": "2 pares",
+        "pct": 25
+      }
+    ],
+    "publishedAt": "04/12/2026, 11:47:46"
+  },
+  {
     "id": 1796030994379,
     "num": "1401",
     "po": "OC 303755 – Troca de idioma DEA",
