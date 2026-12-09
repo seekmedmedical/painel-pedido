@@ -120,38 +120,6 @@
     "publishedAt": "08/10/2026, 16:46:48"
   },
   {
-    "id": 1777730454389,
-    "num": "1387",
-    "po": "",
-    "cliente": "FORTALEZA COMERCIO E DISTRIBUIÇAO LTDA / 48.793.218/0001-77",
-    "dataPed": "28/04/2026",
-    "dataEnt": "14/05/2026",
-    "status": 2,
-    "nfPre": "",
-    "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
-    "transNome": "",
-    "transVol": "2",
-    "transPct": "0",
-    "pasta": "pedidos",
-    "path": "pedidos/1387/index.html",
-    "pagesUrl": "https://seekmedmedical.github.io/painel-pedido/pedidos/1387/",
-    "produtos": [
-      {
-        "name": "Braçadeira Para Injeção Pés Tubulares e Altura Regulável Haste e Apoio de Braço Inox 116-C - HELTER",
-        "desc": "Disponível",
-        "qty": "1",
-        "pct": 100
-      },
-      {
-        "name": "Mesa de Mayo para Instrumental Cir. Pintada c/ Altura regulável com bandeja inox Mod 195-C",
-        "desc": "Em processamento",
-        "qty": "1",
-        "pct": 20
-      }
-    ],
-    "publishedAt": "02/05/2026, 11:00:54"
-  },
-  {
     "id": 1777730085236,
     "num": "1380",
     "po": "ISCPPO00043591",
