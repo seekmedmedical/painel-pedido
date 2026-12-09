@@ -34,7 +34,7 @@
     "dataPed": "27/11/2026",
     "dataEnt": "28/12/2026",
     "status": 2,
-    "nfPre": "OC Navship 303755 – Cotação 2026.015839 – Serviço de troca de idioma de 3 DEAs Zoll AED Plus (GEMSBOK, ORYX, SPRINGBOK)\nRef. Proposta SeekMed 1401 – R$ 1.200,00/aparelho · Total R$ 3.600,00\nEntrada: NF-e Navship 034943 (remessa p/ conserto) + CC (frete CIF terrestre) – Transportadora Marion – recebido 30/11/2026\nDevolução FOB – coleta por conta da Navship · Informar NF 034943 na NF de retorno\nPÁGINA PERSONALIZADA (etapas de serviço) – não republicar pelo backoffice",
+    "nfPre": "OC Navship 303755 – Cotação 2026.015839 – Serviço de troca de idioma de 3 DEAs Zoll AED Plus (GEMSBOK, ORYX, SPRINGBOK)\nRef. Proposta SeekMed 1401 – R$ 1.200,00/aparelho · Total R$ 3.600,00\nEntrada: NF-e Navship 034943 (remessa p/ conserto) + CC (frete CIF terrestre) – Transportadora Marion – recebido 30/11/2026\nDevolução FOB – coleta por conta da Navship · Informar NF 034943 na NF de retorno\nPÁGINA PERSONALIZADA (etapas de serviço) –",
     "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
     "transNome": "TRANSPORTADORA MARION (entrada) / Devolução FOB Navship",
     "transVol": "1",
@@ -63,7 +63,7 @@
         "pct": 50
       }
     ],
-    "publishedAt": "08/12/2026, 21:49:49"
+    "publishedAt": "08/12/2026, 21:50:37"
   },
   {
     "id": 1784738109174,
