@@ -120,33 +120,6 @@
     "publishedAt": "08/10/2026, 16:46:48"
   },
   {
-    "id": 1783969379683,
-    "num": "0082/NF 000466",
-    "po": "OC 109160",
-    "cliente": "SOCIEDADE BENEFICENTE SAO CAMILO - FORTALEZA / 60.975.737/0035-09",
-    "dataPed": "15/07/2026",
-    "dataEnt": "15/08/2026",
-    "status": 5,
-    "nfPre": "OBSERVAÇÕES",
-    "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
-    "transNome": "JCARGAS TRANSPORTES E LOGISTICA LTDA CNPJ: 15.549.044/0001-42",
-    "transVol": "2",
-    "transPct": "100",
-    "pasta": "pedidos",
-    "path": "pedidos/0082/NF 000466/index.html",
-    "pagesUrl": "https://seekmedmedical.github.io/painel-pedido/pedidos/0082/NF 000466/",
-    "docFolder": "pedidos/0082",
-    "produtos": [
-      {
-        "name": "Venoscópio Localizador de Veias AMA QV-600",
-        "desc": "Disponível",
-        "qty": "02/02",
-        "pct": 100
-      }
-    ],
-    "publishedAt": "08/10/2026, 21:58:00"
-  },
-  {
     "id": 1779722286811,
     "num": "2787",
     "po": "",
