@@ -91,32 +91,5 @@
       }
     ],
     "publishedAt": "22/07/2026, 13:35:09"
-  },
-  {
-    "id": 1784140232635,
-    "num": "0089",
-    "po": "",
-    "cliente": "Check Up Hospital Ltda 05.460.308/0001-33",
-    "dataPed": "15/07/2026",
-    "dataEnt": "30/07/2026",
-    "status": 3,
-    "nfPre": "Pedido de Compra (OC nº 81.283). LOT (10) 000085 SN (21) 000827\nNossa Inscrição Suframa: 200126270.\nOrientações para emissão da Nota Fiscal: CST 06, CFOP 6109, informar o Art. 2º da Lei nº 10.996/2004, PIS/COFINS com alíquota reduzida a zero e informar os Arts. 81 e 84 do Decreto nº 7.212/2010 (IPI).\nProximo ao Colegio Ida Nelson - Obs: A entrega deverá ser realizada no setor de Almoxarifado, de segunda a sexta-feira, das 08h às 17h, e aos sábados, das 08h às 12h.",
-    "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
-    "transNome": "AZUL CARGO EXPRESS",
-    "transVol": "1",
-    "transPct": "100",
-    "pasta": "pedidos",
-    "path": "pedidos/0089/index.html",
-    "pagesUrl": "https://seekmedmedical.github.io/painel-pedido/pedidos/0089/",
-    "docFolder": "pedidos/0089",
-    "produtos": [
-      {
-        "name": "Fantoma mamografico de Acreditação",
-        "desc": "",
-        "qty": "01/01",
-        "pct": 100
-      }
-    ],
-    "publishedAt": "08/10/2026, 16:46:48"
   }
 ]
