@@ -33,12 +33,12 @@
     "cliente": "ESTALEIRO NAVSHIP LTDA / 07.171.021/0001-19",
     "dataPed": "27/11/2026",
     "dataEnt": "28/12/2026",
-    "status": 3,
+    "status": 4,
     "nfPre": "OC Navship 303755 – Cotação 2026.015839 – Serviço de troca de idioma de 3 DEAs Zoll AED Plus (GEMSBOK, ORYX, SPRINGBOK)\nRef. Proposta SeekMed 1401 – R$ 1.200,00/aparelho · Total R$ 3.600,00\nEntrada: NF-e Navship 034943 (remessa p/ conserto) + CC (frete CIF terrestre) – Transportadora Marion – recebido 30/11/2026\nDevolução FOB – coleta por conta da Navship · Informar NF 034943 na NF de retorno\nPÁGINA PERSONALIZADA (etapas de serviço) – não republicar pelo backoffice",
     "webhook": "https://hook.us2.make.com/gc6ktwdilcbq3hi59np0772u0xcq69lg",
     "transNome": "Devolução FOB – Transportadora: aguardando dados",
     "transVol": "1",
-    "transPct": "75",
+    "transPct": "90",
     "pasta": "pedidos",
     "path": "pedidos/1401/index.html",
     "pagesUrl": "https://seekmedmedical.github.io/painel-pedido/pedidos/1401/",
@@ -46,24 +46,24 @@
     "produtos": [
       {
         "name": "DEA Zoll AED Plus · SN X24J857787",
-        "desc": "Serviço realizado – troca de idioma (português → inglês) concluída",
+        "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · disponível para coleta",
         "qty": "1",
-        "pct": 75
+        "pct": 90
       },
       {
         "name": "DEA Zoll AED Plus · SN X24J857792",
-        "desc": "Serviço realizado – troca de idioma (português → inglês) concluída",
+        "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · disponível para coleta",
         "qty": "1",
-        "pct": 75
+        "pct": 90
       },
       {
         "name": "DEA Zoll AED Plus · SN X24J857798",
-        "desc": "Serviço realizado – troca de idioma (português → inglês) concluída",
+        "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · disponível para coleta",
         "qty": "1",
-        "pct": 75
+        "pct": 90
       }
     ],
-    "publishedAt": "09/12/2026, 14:35:00"
+    "publishedAt": "09/12/2026, 21:00:00"
   },
   {
     "id": 1784738109174,
