@@ -90,14 +90,14 @@ header{background:#fff;border-bottom:1px solid var(--border);padding:0 40px;heig
     <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
     <span class="logo-text">Seek<span>med</span></span>
   </div>
-  <span id="hBadge" class="badge-status enviado"><span class="dot"></span><span id="hTxt">Disponível para Coleta</span></span>
+  <span id="hBadge" class="badge-status enviado"><span class="dot"></span><span id="hTxt">Coletado</span></span>
 </header>
 <div class="container">
   <div class="order-meta">
     <div>
       <div class="order-number">Serviço #1401 / OC 303755 – Troca de Idioma DEA Zoll</div>
       <div class="order-sub">Cliente: <strong>ESTALEIRO NAVSHIP LTDA / 07.171.021/0001-19</strong> &nbsp;·&nbsp; <strong>27/11/2026 · Previsão de conclusão: até 28/12/2026</strong></div>
-      <div class="order-updated">Última atualização: 09/12/2026</div>
+      <div class="order-updated">Última atualização: 10/12/2026</div>
     </div>
   </div>
   <div class="card" style="margin-bottom:24px;">
@@ -141,10 +141,10 @@ header{background:#fff;border-bottom:1px solid var(--border);padding:0 40px;heig
         <div class="card-body">
           <div class="transport-info">
             <div class="transport-avatar">TM</div>
-            <div><div class="transport-name">Devolução FOB – Transportadora: aguardando dados</div><div class="transport-vol">1 volume &nbsp;·&nbsp; <span class="tag blue">Disponível para coleta · aguardando dados da transportadora</span></div><div class="transport-vol" style="margin-top:4px"><strong>Local de coleta:</strong> Av. Paranapanema, 1343 – ap. 11 – Taboão – Diadema/SP – CEP 09930-450</div><div class="transport-vol" style="margin-top:4px"><strong>Janela:</strong> 10/12/2026 · 08h às 12h e 13h às 15h</div><div class="transport-vol" style="margin-top:4px">Entrada: Transportadora Marion (recebido em 30/11/2026)</div></div>
+            <div><div class="transport-name">Devolução FOB – Transportadora: Marion Transportes</div><div class="transport-vol">1 volume &nbsp;·&nbsp; <span class="tag blue">Coletado em 10/12/2026 · NF-e de retorno 000511</span></div><div class="transport-vol" style="margin-top:4px"><strong>Local de coleta:</strong> Av. Paranapanema, 1343 – ap. 11 – Taboão – Diadema/SP – CEP 09930-450</div><div class="transport-vol" style="margin-top:4px"><strong>Coleta:</strong> 10/12/2026 · motorista, veículo e documentação conferidos</div><div class="transport-vol" style="margin-top:4px">Entrada: Transportadora Marion (recebido em 30/11/2026)</div></div>
           </div>
-          <div class="transport-pct-header"><span>Progresso do serviço</span><span>90%</span></div>
-          <div class="transport-bar"><div class="transport-bar-fill" style="width:90%"></div></div>
+          <div class="transport-pct-header"><span>Progresso do serviço</span><span>100%</span></div>
+          <div class="transport-bar"><div class="transport-bar-fill" style="width:100%"></div></div>
           <div class="transport-stages"><span>Recebido</span><span>Em serviço</span><span>Realizado</span><span>Coleta</span></div>
         </div>
       </div>
@@ -177,7 +177,7 @@ header{background:#fff;border-bottom:1px solid var(--border);padding:0 40px;heig
 // ── STEPS ────────────────────────────────────────────────────────────────
 // done=concluído(✓ sólido) · active=etapa atual(✓ sólido + glow) · sem classe=futuro
 const STATUS_MAP={1:{l:"Recebido em Estoque",c:"em-preparacao"},2:{l:"Em Serviço",c:"em-preparacao"},3:{l:"Serviço Realizado",c:"pronto"},4:{l:"Disponível para Coleta",c:"enviado"},5:{l:"Coletado",c:"pronto"}};
-const sv=4;
+const sv=5;
 for(let i=1;i<=5;i++){
   const e=document.getElementById("s"+i);
   e.className="step"+(i<sv?" done":i===sv?" active":"");
@@ -188,7 +188,7 @@ for(let i=1;i<=5;i++){
 const hb=document.getElementById("hBadge");hb.className="badge-status "+STATUS_MAP[sv].c;hb.innerHTML='<span class="dot"></span><span>'+STATUS_MAP[sv].l+'</span>';
 
 // ── PRODUTOS ─────────────────────────────────────────────────────────────
-const pr=[{"name": "DEA Zoll AED Plus · SN X24J857787", "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · disponível para coleta", "qty": "1", "pct": 90}, {"name": "DEA Zoll AED Plus · SN X24J857792", "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · disponível para coleta", "qty": "1", "pct": 90}, {"name": "DEA Zoll AED Plus · SN X24J857798", "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · disponível para coleta", "qty": "1", "pct": 90}];const pl=document.getElementById("productList");
+const pr=[{"name": "DEA Zoll AED Plus · SN X24J857787", "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · coletado em 10/12/2026", "qty": "1", "pct": 100}, {"name": "DEA Zoll AED Plus · SN X24J857792", "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · coletado em 10/12/2026", "qty": "1", "pct": 100}, {"name": "DEA Zoll AED Plus · SN X24J857798", "desc": "Serviço realizado – troca de idioma (português → inglês) concluída · coletado em 10/12/2026", "qty": "1", "pct": 100}];const pl=document.getElementById("productList");
 pr.forEach((p,i)=>{const pct=Math.min(100,Math.max(0,p.pct));const bc=pct>=80?"full":pct>=40?"":pct>=20?"mid":"low";pl.innerHTML+='<div><div class="product-item"><span class="product-num">'+String(i+1).padStart(2,"0")+'.</span><div class="product-info"><div class="product-name">'+p.name+'</div><div class="product-desc">'+p.desc+'</div><div class="bar-wrap"><div class="bar-fill '+bc+'" style="width:'+pct+'%"></div></div></div><span class="product-qty">'+p.qty+'</span></div>'+(i<pr.length-1?'<div class="product-divider" style="margin:12px 0"></div>':'')+'</div>';});
 
 // ── TRANSPORTE — tag já injetada no HTML pelo backoffice ─────────────────
